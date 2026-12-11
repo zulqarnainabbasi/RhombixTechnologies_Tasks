@@ -1,0 +1,33 @@
+Test Case ID,Test Description,Input,Expected Result,Actual Result (Samsung A04s),Status (Samsung A04s),Actual Result (C Program),Status (C Program)
+ADD_01,Addition of two positive integers,5 + 3,8,8,Pass,8,Pass
+ADD_02,Addition of two negative numbers,-4 + -6,-10,-10,Pass,-10,Pass
+ADD_03,Addition of a positive and a negative number,10 + -4,6,6,Pass,6,Pass
+ADD_04,Addition with zero,7 + 0,7,7,Pass,7,Pass
+ADD_05,Addition of decimal numbers,2.5 + 1.5,4,4,Pass,4,Pass
+ADD_06,Addition of large numbers (boundary),999999999 + 1,1000000000,1000000000,Pass,1000000000,Pass
+ADD_07,Invalid input: letters,abc + 5,"Error or input rejected, no crash",Letters could not be typed (calculator rejected the input),Pass,Invalid input,Pass
+ADD_08,Invalid input: second number missing,5 + (no number) =,"Error or 5 displayed, no crash","Error: ""Invalid format used"" (no crash)",Pass,Invalid input,Pass
+SUB_01,Subtraction of two positive numbers,9 - 4,5,5,Pass,5,Pass
+SUB_02,Subtracting a larger number from a smaller one,3 - 8,-5,-5,Pass,-5,Pass
+SUB_03,Subtracting a negative number,5 - (-2),7,7,Pass,7,Pass
+SUB_04,Subtracting zero,6 - 0,6,6,Pass,6,Pass
+SUB_05,Subtracting a number from itself,7 - 7,0,0,Pass,0,Pass
+SUB_06,Subtraction of decimal numbers,5.5 - 2.5,3,3,Pass,3,Pass
+SUB_07,Invalid input: letters,abc - 5,"Error or input rejected, no crash",Letters could not be typed (calculator rejected the input),Pass,Invalid input,Pass
+SUB_08,Invalid input: second number missing,5 - (no number) =,"Error or 5 displayed, no crash","Error: ""Invalid format used"" (no crash)",Pass,Invalid input,Pass
+MUL_01,Multiplication of two positive numbers,6 × 4,24,24,Pass,24,Pass
+MUL_02,Multiplication of a negative and a positive number,-3 × 5,-15,-15,Pass,-15,Pass
+MUL_03,Multiplication of two negative numbers,-4 × -2,8,8,Pass,8,Pass
+MUL_04,Multiplication by zero,9 × 0,0,0,Pass,0,Pass
+MUL_05,Multiplication of a decimal number,2.5 × 4,10,10,Pass,10,Pass
+MUL_06,Multiplication of large numbers (boundary),99999 × 99999,9999800001,9999800001,Pass,9999800001,Pass
+MUL_07,Invalid input: letters,abc × 5,"Error or input rejected, no crash",Letters could not be typed (calculator rejected the input),Pass,Invalid input,Pass
+MUL_08,Invalid input: second number missing,5 × (no number) =,"Error or 5 displayed, no crash","Error: ""Invalid format used"" (no crash)",Pass,Invalid input,Pass
+DIV_01,Division of two positive numbers,12 ÷ 4,3,3,Pass,3,Pass
+DIV_02,Division of a negative number by a positive number,-10 ÷ 2,-5,-5,Pass,-5,Pass
+DIV_03,Division of two negative numbers,-8 ÷ -2,4,4,Pass,4,Pass
+DIV_04,Division of zero by a non-zero number,0 ÷ 5,0,0,Pass,0,Pass
+DIV_05,Division with a decimal result,7 ÷ 2,3.5,3.5,Pass,3.5,Pass
+DIV_06,Division by zero,5 ÷ 0,"Error message, no crash","Error: ""Can't divide by zero"" (no crash)",Pass,Can't divide by zero,Pass
+DIV_07,Invalid input: letters,abc ÷ 5,"Error or input rejected, no crash",Letters could not be typed (calculator rejected the input),Pass,Invalid input,Pass
+DIV_08,Invalid input: second number missing,5 ÷ (no number) =,"Error or 5 displayed, no crash","Error: ""Invalid format used"" (no crash)",Pass,Invalid input,Pass
