@@ -1,6 +1,6 @@
 # RhombixTechnologies_Tasks
 
-## Task 2: Write Test Cases for a Calculator Application
+## Task 1: Write Test Cases for a Calculator Application
 **Domain:** QA & Software Testing
 
 This repository contains test cases for a basic calculator app (addition, subtraction, multiplication and division), covering valid and invalid inputs.
